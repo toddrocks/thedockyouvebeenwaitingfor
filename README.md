@@ -1,5 +1,7 @@
 # The Dock You've Been Waiting For — Landing Page Starter Kit
 
+Status: off market. No price is published on this site.
+
 **Property:** 4658 County Highway 83A W, Freeport, FL 32439
 **Domain:** thedockyouvebeenwaitingfor.com
 **Listed & marketed by:** Todd Siegrist · Real Estate Strategist · Dalton Wade Real Estate Group (broker of record)
@@ -18,9 +20,6 @@ The walkthrough and highlight-reel sections were removed at your request; they c
 
 ### Headshot
 The agent photo uses `assets/todd-headshot-pro.jpg` (currently `Todd_Siegrist_Headshot_2026.jpg`). To use a different one, drop your preferred image into `assets/` under that exact filename.
-
-### MLS link — already wired
-"View the full MLS listing" points to your flexmls share URL. No action needed unless the link changes.
 
 ---
 
@@ -55,7 +54,7 @@ Unused photos from your set (extra dock/yard/interior shots) can be dropped in b
 
 ## Notes
 - **Phone/text:** 850-797-0627 is wired into every call button, the sticky mobile bar, and the tap-to-text links. Change it by find-replacing `18507970627` (tel/sms) and the displayed `850-797-0627`.
-- **Price:** shown as $1,000,000 with "open to all reasonable offers." Search `1,000,000` to adjust.
+- **Price:** none. The property is off market.
 - **Design system:** dark base, water-blue (#0099FF) + sunset-gold (#C7A95B) accents, Newsreader / IBM Plex Sans / IBM Plex Mono — consistent with your other pages, tuned warmer for a lifestyle audience.
 - Removed from the earlier plan: the trust-documents block (survey / inspections), since those are stale — no dead weight pointing buyers at old paperwork.
 
@@ -82,7 +81,7 @@ A standalone pricing-evidence page at `comps.html`. Upload it alongside `index.h
 
 **Sources:** the comps page links directly to each property's MLS record. The raw CMA PDF is intentionally not published.
 
-**To change the price** on this page, find-and-replace `1,000,000`. Value-range figures live in the hero verdict block and the closing CTA.
+`comps.html` now forwards to the home page.
 
 
 ## Copy notes (current version)

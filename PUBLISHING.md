@@ -1,5 +1,7 @@
 # Publishing Guide — The Dock You've Been Waiting For
 
+Status: off market. No price is published on this site.
+
 Everything you need to get the page live at **thedockyouvebeenwaitingfor.com**. No coding required.
 
 The kit is two things that must stay together: **`index.html`** and the **`assets/`** folder. Wherever they go, they go side by side.
@@ -67,8 +69,7 @@ Open the **live site on your phone** (that's how buyers see it) and check:
 2. Tap **Call** and **Text** in the bottom bar → your dialer / messages open to 850-797-0627.
 3. Tap **Email Todd** → a new email opens to **todd@toddrocks.com** (change this in `index.html` if you want a different inbox — find-and-replace all instances).
 4. Scroll the whole page: every photo loads, no broken-image icons.
-5. Tap **View the full MLS listing** → it opens flexmls.
-6. Point your phone camera at the **actual QR code on your sign** and confirm it lands on the live site.
+5. Point your phone camera at the **actual QR code on your sign** and confirm it lands on the live site.
 
 When those pass, you're ready to go.
 
@@ -80,4 +81,4 @@ When those pass, you're ready to go.
 - **Email:** wired to `todd@toddrocks.com`.
 - **Video:** the walkthrough and reel sections were removed for now. When your videos are ready, they can be added back as auto-embedding YouTube slots (one line each).
 - **Headshot:** `assets/todd-headshot-pro.jpg`. Drop a different image in under that name to swap.
-- **Price / phone / address** are edited by find-and-replace in `index.html` (`1,000,000`, `18507970627` / `850-797-0627`, and the address text).
+- **Phone / address** are edited by find-and-replace in `index.html` (`18507970627` / `850-797-0627`, and the address text).
